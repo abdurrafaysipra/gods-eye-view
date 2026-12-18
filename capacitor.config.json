@@ -1,0 +1,8 @@
+{
+  "appId": "com.abdurrafaysipra.godseyeview",
+  "appName": "Gods Eye View",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
